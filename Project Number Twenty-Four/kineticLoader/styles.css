@@ -4,15 +4,70 @@
     box-sizing: border-box;
 }
 
+:root {
+    --backgroundColor: #2c3e50;
+    --kineticColor: rgb(0, 132, 255);
+    --kineticColorB: rgb(255, 0, 157);
+}
+
 body {
-    font-family: 'Roboto', sans-serif;
-    background-color: rgb(27, 48, 68);
+    background-color: var(--backgroundColor);
     margin: 0;
     display: flex;
-    flex-direction: column;
     align-items: center;
     justify-content: center;
     height: 100vh;
     overflow: hidden;
 }
 
+.kinetic {
+    position: relative;
+    height: 120px;
+    width: 120px;
+}
+
+.kinetic::after, .kinetic::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    border: 80px solid transparent;
+    border-bottom-color: var(--kineticColor);
+    animation: rotateA 3s linear infinite 0.75s;
+}
+
+.kinetic::before {
+    transform: rotate(90deg);
+    animation: rotateB 3s linear infinite;
+    border-bottom-color: var(--kineticColorB);
+}
+
+@keyframes rotateA {
+    0%, 25% {
+        transform: rotate(0deg);
+    }
+
+    50%, 75% {
+        transform: rotate(180deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes rotateB {
+    0%, 25% {
+        transform: rotate(90deg);
+    }
+
+    50%, 75% {
+        transform: rotate(270deg);
+    }
+
+    100% {
+        transform: rotate(450deg);
+    }
+}
