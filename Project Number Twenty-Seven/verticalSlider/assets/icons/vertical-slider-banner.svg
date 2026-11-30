@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" role="img" aria-labelledby="title desc">
+<title id="title">Vertical Slider</title><desc id="desc">Two columns of printed arrows travel in opposite directions beside the project title.</desc>
+<defs><pattern id="paper" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".8" fill="#f6efe2" opacity=".12"/></pattern>
+<pattern id="up" width="206" height="148" patternUnits="userSpaceOnUse" patternTransform="translate(828 28)"><rect width="206" height="148" fill="#d6ff61"/><path d="M39 106 102 39 166 106" fill="none" stroke="#182822" stroke-width="26"/><path d="M0 147H206" stroke="#182822" stroke-opacity=".45" stroke-dasharray="5 5"/></pattern>
+<pattern id="down" width="206" height="148" patternUnits="userSpaceOnUse" patternTransform="translate(1046 90)"><rect width="206" height="148" fill="#ffa089"/><path d="m39 42 63 67 64-67" fill="none" stroke="#182822" stroke-width="26"/><path d="M0 147H206" stroke="#182822" stroke-opacity=".45" stroke-dasharray="5 5"/></pattern></defs>
+<rect width="1280" height="400" fill="#182822"/><rect width="1280" height="400" fill="url(#paper)"/>
+<g font-family="Consolas,monospace" font-size="18" fill="#d6ff61" letter-spacing="2"><text x="58" y="55">JOHN DOWNS</text><text x="58" y="362">HTML  /  CSS  /  JAVASCRIPT</text></g>
+<path d="M58 77H770M58 319H770" stroke="#789186"/>
+<g fill="#fff7e8" font-family="Arial,Helvetica,sans-serif" font-size="128" font-weight="bold" letter-spacing="-6"><text x="51" y="191">Vertical</text><text x="51" y="297">Slider</text></g>
+<rect x="828" width="206" height="400" fill="url(#up)"/><rect x="1046" width="206" height="400" fill="url(#down)"/></svg>
