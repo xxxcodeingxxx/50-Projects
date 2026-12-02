@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><title>Profile card</title>
+<rect x="10" y="5" width="53" height="47" rx="6" fill="#171717"/>
+<rect x="1" y="12" width="56" height="47" rx="6" fill="#123DCB"/>
+<rect x="9" y="39" width="22" height="12" rx="5" fill="#FFF2D5"/>
+<rect x="14" y="22" width="12" height="12" rx="6" fill="#FFF2D5"/>
+<rect x="36" y="26" width="15" height="4" rx="2" fill="#FFF2D5"/>
+<rect x="36" y="36" width="11" height="4" rx="2" fill="#FFF2D5"/>
+<rect x="39" y="48" width="17" height="9" rx="3" fill="#FF7800"/>
+</svg>
