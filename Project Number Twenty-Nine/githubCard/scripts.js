@@ -46,6 +46,7 @@ function createUserCard(user) {
                 <h2>
                     ${user.name}
                 </h2>
+                <h3 class='user-location'>${user.location}</h3>
                 <p>
                     ${user.bio}
                 </p>

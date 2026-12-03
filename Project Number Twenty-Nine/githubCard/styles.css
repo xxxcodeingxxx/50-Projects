@@ -99,6 +99,13 @@ body {
     margin-left: 0.5rem;
 }
 
+.user-location {
+    margin-top: -1.5rem;
+    font-size: .875rem;
+    color: var(--txt-color);
+    font-weight: 200;
+}
+
 .repo {
     text-decoration: none;
     color: var(--txt-color);
