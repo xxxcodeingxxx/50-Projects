@@ -5,6 +5,8 @@
 }
 
 body {
+    background-color: darksalmon;
+    color: steelblue;
     font-family: 'Roboto', sans-serif;
     margin: 0;
     display: flex;
@@ -15,3 +17,24 @@ body {
     overflow: hidden;
 }
 
+div {
+    position: absolute;
+    bottom: 20px;
+    background: rgba(0, 0, 0, 0.1);
+    padding: 10px 20px;
+    font-size: 18px;
+}
+
+input {
+    width: 50px;
+    padding: 5px;
+    font-size: 18px;
+    background-color: darksalmon;
+    border: none;
+    text-align: center;
+    color: steelblue;
+}
+
+input:focus {
+    outline: none;
+}
