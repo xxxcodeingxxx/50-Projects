@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.svg" width="100%" alt="Pick Two by John Downs — Good and Fast are on. Cheap is off.">
+  <img src="./assets/images/banner.svg" width="100%" alt="Pick Two by John Downs — Good and Fast are on. Cheap is off.">
   <p></p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&amp;logo=css&amp;logoColor=white" alt="CSS">
@@ -20,11 +20,11 @@ Which two matter most?
 
 ## 🎛️ What gives?
 
-| ✨ Good | ⚡ Fast | 💸 Cheap | The trade-off |
-| :---: | :---: | :---: | --- |
-| 🟢 On | 🟢 On | ⚪ Off | Bring in an extra painter. Friday works, but the price goes up. |
-| 🟢 On | ⚪ Off | 🟢 On | Keep the prep work. Give the painter a few more days. |
-| ⚪ Off | 🟢 On | 🟢 On | The walls get a fresh coat. Those old nail holes still show. |
+| ✨ Good | ⚡ Fast | 💸 Cheap | The trade-off                                                   |
+| :-----: | :-----: | :------: | --------------------------------------------------------------- |
+|  🟢 On  |  🟢 On  |  ⚪ Off  | Bring in an extra painter. Friday works, but the price goes up. |
+|  🟢 On  | ⚪ Off  |  🟢 On   | Keep the prep work. Give the painter a few more days.           |
+| ⚪ Off  |  🟢 On  |  🟢 On   | The walls get a fresh coat. Those old nail holes still show.    |
 
 ## 🧩 Under the hood
 
