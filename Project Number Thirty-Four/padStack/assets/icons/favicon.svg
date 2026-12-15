@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>PadStack</title>
+  <path fill="#FFE459" d="M11 1H53A10 10 0 0 1 63 11V45L45 63H11A10 10 0 0 1 1 53V11A10 10 0 0 1 11 1Z"/>
+  <path fill="#E9AB25" d="M45 63V52A7 7 0 0 1 52 45H63Z"/>
+  <g stroke="#09132E" stroke-width="5">
+    <path d="M19 8L14 35M30 8L25 35M10 16H36M8 27H34"/>
+    <path stroke-linecap="round" d="M12 42H49M12 52H33"/>
+  </g>
+</svg>
