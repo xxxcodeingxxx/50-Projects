@@ -5,6 +5,8 @@
     --primary-color: #9ec862;
     --bg-color: #7bdaf3;
     --color-white: #fff;
+    --pink-color: #ff85cc;
+    --blue-color: #00c4f5;
 }
 
 * {
@@ -40,7 +42,6 @@ body {
 }
 
 .note .tools {
-    background-color: var(--primary-color);
     display: flex;
     justify-content: flex-end;
     padding: 0.5rem;
@@ -67,4 +68,20 @@ body {
 
 .hidden {
     display: none;
+}
+
+.main {
+    padding: 20px;
+}
+
+.green {
+    background-color: var(--primary-color);
+}
+
+.pink {
+    background-color: var(--pink-color);
+}
+
+.blue {
+    background-color: var(--blue-color);
 }
